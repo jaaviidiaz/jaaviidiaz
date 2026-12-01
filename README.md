@@ -15,9 +15,9 @@ Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) en Davante
 [![Kotlin](https://img.shields.io/badge/Kotlin-333333?style=flat&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Odoo](https://img.shields.io/badge/Odoo-333333?style=flat&logo=odoo&logoColor=white)](https://www.odoo.com/)
 [![Linux](https://img.shields.io/badge/Linux-6E6E6E?style=flat&logo=linux&logoColor=white)](https://kernel.org/)
+[![GitHub](https://img.shields.io/badge/GitHub-555555?style=flat&logo=github&logoColor=white)](https://github.com/)
 
 ### Por aprender 
-[![GitHub](https://img.shields.io/badge/GitHub-555555?style=flat&logo=github&logoColor=white)](https://github.com/)
 [![Python](https://img.shields.io/badge/Python-181717?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-181717?style=flat&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 
@@ -30,6 +30,7 @@ Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) en Davante
 [![Kotlin](https://img.shields.io/badge/Kotlin-333333?style=flat&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Python](https://img.shields.io/badge/Python-181717?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-181717?style=flat&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![GitHub](https://img.shields.io/badge/GitHub-555555?style=flat&logo=github&logoColor=white)](https://github.com/)
 ---
 
 ## En qué me quiero enfocar
